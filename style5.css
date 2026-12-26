@@ -1,0 +1,28 @@
+body{
+    background-image: url(daksyam.jpeg);
+    
+}
+nav{
+    text-align: right;
+}
+div{
+    background-color: rgb(215, 225, 250);
+}
+p{
+    background-color: aqua;
+    border: 2px solid;
+}
+.skill{
+    color: rgb(33, 175, 45);
+    
+}
+.skill{
+    background-color: rgb(127, 204, 255);
+    border: 20px;
+    text-align: center;
+}
+.skills{
+    display: grid;
+    grid-template-columns: repeat(2.afr);
+    gap: 20px;
+}
